@@ -3,7 +3,7 @@
   "short_name": "GastroApp",
   "description": "Control de stock, insumos, ventas y gastos para tu emprendimiento gastronómico",
   "lang": "es-AR",
-  "start_url": "./index.html",
+  "start_url": "./app.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
